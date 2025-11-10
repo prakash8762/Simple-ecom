@@ -1,0 +1,22 @@
+{
+  "users": [
+    {
+      "id": "6792",
+      "Uname": "Prakash",
+      "email": "toxic.poisonmlbb@gmail.com",
+      "password": "11221122"
+    },
+    {
+      "id": "3870",
+      "Uname": "Ranjan",
+      "email": "pkgowda1504@gmail.com",
+      "password": "12345678"
+    },
+    {
+      "id": "dbe1",
+      "Uname": "Jabez",
+      "email": "oih@gmai.com",
+      "password": "jabez123"
+    }
+  ]
+}
